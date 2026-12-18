@@ -38,8 +38,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Lambdasz/Aerial-Analytics-Platform.git
-        tag: v2.12.8
-        commit: ae25078416c468fe9c40d1a9d9e9dc7179da764b
+        tag: v2.12.9
+        commit: c38832d46bc1fe549e5dd55fccffc73dead2343b
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
